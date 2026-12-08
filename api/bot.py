@@ -41,20 +41,23 @@ ADMIN_USERNAME = "https://t.me/MK_TRADER586"
 ADMIN_USER_ID = 7588675873
 PHOTO_URL = "https://i.postimg.cc/4nRdvZ79/file-00000000f56082118b205bedf79869e1.png"
 
+def ce(emoji_id: str, fallback: str) -> str:
+    return f'<tg-emoji emoji-id="{emoji_id}">{fallback}</tg-emoji>'
+
 def get_join_post_caption(user_first_name):
     return (
-        f"⚡ 𝐖𝐀𝐍𝐓 𝟏𝟎 𝐅𝐑𝐄𝐄 𝐐𝐔𝐎𝐓𝐄𝐗 𝐒𝐈𝐆𝐍𝐀𝐋𝐒? ⚡️\n\n"
-        f"👋 𝐇𝐞𝐥𝐥𝐨, {user_first_name}!\n"
-        f"👑 𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 {BRAND_NAME} 🖤\n\n"
-        f"💎 𝐖𝐇𝐀𝐓 𝐘𝐎𝐔'𝐋𝐋 𝐆𝐄𝐓:\n"
-        f"✅ 𝟏𝟎 𝐅𝐫𝐞𝐞 𝐓𝐫𝐚𝐝𝐢𝐧𝐠 𝐒𝐢𝐠𝐧𝐚𝐥𝐬 📊\n"
-        f"📈 𝐌𝐚𝐫𝐤𝐞𝐭 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬 & 𝐒𝐞𝐭𝐮𝐩𝐬 🎯\n"
-        f"📉 𝐓𝐫𝐚𝐝𝐢𝐧𝐠 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐞𝐬 & 𝐈𝐧𝐬𝐢𝐠𝐡𝐭𝐬 💡\n"
-        f"💎 𝐕𝐈𝐏 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 𝐔𝐩𝐝𝐚𝐭𝐞𝐬 🚀\n\n"
-        f"🚀 𝐉𝐎𝐈𝐍 𝐍𝐎𝐖 — 𝐒𝐓𝐀𝐘 𝐂𝐎𝐍𝐍𝐄𝐂𝐓𝐄𝐃!\n\n"
-        f"🔗 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋:\n"
-        f"{CHANNEL_LINK}\n\n"
-        f"👑 {BRAND_NAME} | 𝐕𝐈𝐏 𝐙𝐎𝐍𝐄 ⚡"
+        f'{ce("5224607267797606837", "⚡")} 𝐖𝐀𝐍𝐓 𝟏𝟎 𝐅𝐑𝐄𝐄 𝐐𝐔𝐎𝐓𝐄𝐗 𝐒𝐈𝐆𝐍𝐀𝐋𝐒? {ce("5224607267797606837", "⚡")}\n\n'
+        f'{ce("5870734657384877785", "👋")} 𝐇𝐞𝐥𝐥𝐨, {user_first_name}!\n'
+        f'{ce("5958376256788502078", "👑")} 𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 {BRAND_NAME} {ce("5994453058656931434", "🖤")}\n\n'
+        f'{ce("5958376256788502078", "💎")} 𝐖𝐇𝐀𝐓 𝐘𝐎𝐔\'𝐋𝐋 𝐆𝐄𝐓:\n'
+        f'{ce("5206607081334906820", "✅")} 𝟏𝟎 𝐅𝐫𝐞𝐞 𝐓𝐫𝐚𝐝𝐢𝐧𝐠 𝐒𝐢𝐠𝐧𝐚𝐥𝐬 {ce("5231200819986047254", "📊")}\n'
+        f'{ce("5449683594425410231", "📈")} 𝐌𝐚𝐫𝐤𝐞𝐭 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬 & 𝐒𝐞𝐭𝐮𝐩𝐬 {ce("5935847413859225147", "🎯")}\n'
+        f'{ce("5447183459602669338", "📉")} 𝐓𝐫𝐚𝐝𝐢𝐧𝐠 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐞𝐬 & 𝐈𝐧𝐬𝐢𝐠𝐡𝐭𝐬 {ce("5422439311196834318", "💡")}\n'
+        f'{ce("5958376256788502078", "💎")} 𝐕𝐈𝐏 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 𝐔𝐩𝐝𝐚𝐭𝐞𝐬 {ce("5415655814079723871", "🚀")}\n\n'
+        f'{ce("5415655814079723871", "🚀")} 𝐉𝐎𝐈𝐍 𝐍𝐎𝐖 — 𝐒𝐓𝐀𝐘 𝐂𝐎𝐍𝐍𝐄𝐂𝐓𝐄𝐃!\n\n'
+        f'{ce("5271604874419647061", "🔗")} 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋:\n'
+        f'{CHANNEL_LINK}\n\n'
+        f'{ce("5958376256788502078", "👑")} {BRAND_NAME} | 𝐕𝐈𝐏 𝐙𝐎𝐍𝐄 {ce("5224607267797606837", "⚡")}'
     )
 
 # =====================================================================
@@ -124,28 +127,28 @@ async def send_data_to_log_channel(update: Update, context: ContextTypes.DEFAULT
 
         if "Join Request" in source_action:
             count_val = get_next_count(JOIN_COUNTER_FILE)
-            count_label = "📊 𝐑𝐞𝐪𝐮𝐞𝐬𝐭𝐬"
+            count_label = f'{ce("5231200819986047254", "📊")} 𝐑𝐞𝐪𝐮𝐞𝐬𝐭𝐬'
         else:
             count_val = get_next_count(START_COUNTER_FILE)
-            count_label = "📊 𝐒𝐭𝐚𝐫𝐭𝐬"
+            count_label = f'{ce("5231200819986047254", "📊")} 𝐒𝐭𝐚𝐫𝐭𝐬'
 
         pkt_time = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5)
         current_time = pkt_time.strftime("%d %b %Y, %I:%M %p")
 
         log_msg = (
-            f"⭐ 𝐍𝐄𝐖 𝐔𝐒𝐄𝐑 𝐃𝐀𝐓𝐀 𝐂𝐀𝐏𝐓𝐔𝐑𝐄𝐃 ⭐\n"
-            f"━━━━━━•❅•°•❈•°•❅•━━━━━━\n"
-            f"🤖 𝐁𝐨𝐭 𝐍𝐚𝐦𝐞: {BOT_NAME}\n"
-            f"👑 𝐁𝐫𝐚𝐧𝐝: {BRAND_NAME}\n"
-            f"🆔 𝐔𝐬𝐞𝐫 𝐈𝐃: {user_id}\n"
-            f"🕵🏻‍♂️ 𝐔𝐬𝐞𝐫𝐧𝐚𝐦𝐞: {username}\n"
-            f"📛 𝐍𝐚𝐦𝐞: {full_name}\n"
-            f"📢 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: {channel_name}\n"
-            f"{count_label}: #{count_val}\n"
-            f"🕐 𝐓𝐢𝐦𝐞: {current_time}\n"
-            f"📱 𝐒𝐨𝐮𝐫𝐜𝐞: {source_action}\n"
-            f"━━━━━━•❅•°•❈•°•❅•━━━━━━\n"
-            f"🔥 𝐁𝐨𝐭: {BOT_USERNAME} ❤️"
+            f'{ce("5438496463044752972", "⭐")} 𝐍𝐄𝐖 𝐔𝐒𝐄𝐑 𝐃𝐀𝐓𝐀 𝐂𝐀𝐏𝐓𝐔𝐑𝐄𝐃 {ce("5438496463044752972", "⭐")}\n'
+            f'━━━━━━•❅•°•❈•°•❅•━━━━━━\n'
+            f'{ce("5931415565955503486", "🤖")} 𝐁𝐨𝐭 𝐍𝐚𝐦𝐞: {BOT_NAME}\n'
+            f'{ce("5958376256788502078", "👑")} 𝐁𝐫𝐚𝐧𝐝: {BRAND_NAME}\n'
+            f'{ce("5877485980901971030", "🆔")} 𝐔𝐬𝐞𝐫 𝐈𝐃: {user_id}\n'
+            f'{ce("5879770735999717115", "🕵🏻‍♂️")} 𝐔𝐬𝐞𝐫𝐧𝐚𝐦𝐞: {username}\n'
+            f'{ce("5879770735999717115", "📛")} 𝐍𝐚𝐦𝐞: {full_name}\n'
+            f'{ce("5424818078833715060", "📢")} 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: {channel_name}\n'
+            f'{count_label}: #{count_val}\n'
+            f'{ce("5413879192267805083", "🕐")} 𝐓𝐢𝐦𝐞: {current_time}\n'
+            f'{ce("5877396173135811032", "📱")} 𝐒𝐨𝐮𝐫𝐜𝐞: {source_action}\n'
+            f'━━━━━━•❅•°•❈•°•❅•━━━━━━\n'
+            f'{ce("5424972470023104089", "🔥")} 𝐁𝐨𝐭: {BOT_USERNAME} {ce("4996980495100150380", "❤️")}'
         )
 
         try:
@@ -155,18 +158,21 @@ async def send_data_to_log_channel(update: Update, context: ContextTypes.DEFAULT
                 await context.bot.send_photo(
                     chat_id=LOG_CHANNEL_ID,
                     photo=file_id,
-                    caption=log_msg
+                    caption=log_msg,
+                    parse_mode="HTML"
                 )
             else:
                 await context.bot.send_message(
                     chat_id=LOG_CHANNEL_ID,
-                    text=log_msg + "\n\n*(⚠️ 𝐔𝐒𝐄𝐑 𝐇𝐀𝐒 𝐍𝐎 𝐏𝐑𝐎𝐅𝐈𝐋𝐄 𝐏𝐇𝐎𝐓𝐎 ☠️)*"
+                    text=log_msg + f'\n\n<i>({ce("5447644880824181073", "⚠️")} 𝐔𝐒𝐄𝐑 𝐇𝐀𝐒 𝐍𝐎 𝐏𝐑𝐎𝐅𝐈𝐋𝐄 𝐏𝐇𝐎𝐓𝐎 {ce("5260293700088511294", "☠️")})</i>',
+                    parse_mode="HTML"
                 )
         except Exception as inner_e:
             print(f"Photo sending error: {inner_e}")
             await context.bot.send_message(
                 chat_id=LOG_CHANNEL_ID,
-                text=log_msg
+                text=log_msg,
+                parse_mode="HTML"
             )
     except Exception as e:
         print(f"Log error: {e}")
@@ -180,21 +186,22 @@ async def send_first_post(chat_id, user, context):
         caption_text_1 = get_join_post_caption(user_first_name)
 
         keyboard_1 = [
-    [InlineKeyboardButton(
-        "𝙹𝙾𝙸𝙽 𝙼.𝙺 𝙿𝚁𝙴𝙼𝙸𝚄𝙼 𝚅𝙸𝙿 𝙲𝙷𝙰𝙽𝙽𝙴𝙻",
-        url=CHANNEL_LINK,
-        api_kwargs={
-            "style": "primary",
-            "icon_custom_emoji_id": "5271604874419647061"
-        })]
-]
+            [InlineKeyboardButton(
+                "𝙹𝙾𝙸𝙽 𝙼.𝙺 𝙿𝚁𝙴𝙼𝙸𝚄𝙼 𝚅𝙸𝙿 𝙲𝙷𝙰𝙽𝙽𝙴𝙻",
+                url=CHANNEL_LINK,
+                api_kwargs={
+                    "style": "primary",
+                    "icon_custom_emoji_id": "5271604874419647061"
+                }
+            )]
+        ]
 
         await context.bot.send_photo(
             chat_id=chat_id,
             photo=PHOTO_URL,
             caption=caption_text_1,
             reply_markup=InlineKeyboardMarkup(keyboard_1),
-            parse_mode="Markdown"
+            parse_mode="HTML"
         )
     except Exception as e:
         print(f"First post error: {e}")
@@ -217,38 +224,66 @@ async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     user_name = user.first_name if user and user.first_name else "User"
     kb = InlineKeyboardMarkup([
-        [InlineKeyboardButton("📢 𝐉𝐎𝐈𝐍 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋", url=CHANNEL_LINK)],
-        [InlineKeyboardButton("💬 𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑 👑", url=ADMIN_USERNAME)]
+        [InlineKeyboardButton(
+            "𝐉𝐎𝐈𝐍 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋",
+            url=CHANNEL_LINK,
+            api_kwargs={
+                "style": "success",
+                "icon_custom_emoji_id": "5424818078833715060"
+            }
+        )],
+        [InlineKeyboardButton(
+            "𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑",
+            url=ADMIN_USERNAME,
+            api_kwargs={
+                "style": "danger",
+                "icon_custom_emoji_id": "5958376256788502078"
+            }
+        )]
     ])
     await update.message.reply_text(
-        f"👋 𝐇𝐞𝐥𝐥𝐨, {user_name}!\n\n"
-        f"👑 **{BOT_NAME}** 𝐢𝐬 𝐚𝐜𝐭𝐢𝐯𝐞.",
+        f'{ce("5870734657384877785", "👋")} 𝐇𝐞𝐥𝐥𝐨, {user_name}!\n\n'
+        f'{ce("5958376256788502078", "👑")} <b>{BOT_NAME}</b> 𝐢𝐬 𝐚𝐜𝐭𝐢𝐯𝐞.',
         reply_markup=kb,
-        parse_mode="Markdown",
+        parse_mode="HTML",
         disable_web_page_preview=True
     )
 
 async def channel_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     kb = InlineKeyboardMarkup([
-        [InlineKeyboardButton("📢 𝐉𝐎𝐈𝐍 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋", url=CHANNEL_LINK)]
+        [InlineKeyboardButton(
+            "𝐉𝐎𝐈𝐍 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋",
+            url=CHANNEL_LINK,
+            api_kwargs={
+                "style": "success",
+                "icon_custom_emoji_id": "5424818078833715060"
+            }
+        )]
     ])
     await update.message.reply_text(
-        f"📢 **𝐌.𝐊 𝐓𝐑𝐀𝐃𝐄𝐑 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋**\n\n"
-        f"👇 **𝐓𝐚𝐩 𝐭𝐡𝐞 𝐁𝐮𝐭𝐭𝐨𝐧 𝐁𝐞𝐥𝐨𝐰 𝐭𝐨 𝐉𝐨𝐢𝐧!**",
+        f'{ce("5424818078833715060", "📢")} <b>𝐌.𝐊 𝐓𝐑𝐀𝐃𝐄𝐑 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋</b>\n\n'
+        f'{ce("5875008416132370818", "👇")} <b>𝐓𝐚𝐩 𝐭𝐡𝐞 𝐁𝐮𝐭𝐭𝐨𝐧 𝐁𝐞𝐥𝐨𝐰 𝐭𝐨 𝐉𝐨𝐢𝐧!</b>',
         reply_markup=kb,
-        parse_mode="Markdown",
+        parse_mode="HTML",
         disable_web_page_preview=True
     )
 
 async def contact_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     kb = InlineKeyboardMarkup([
-        [InlineKeyboardButton("💬 𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑 👑", url=ADMIN_USERNAME)]
+        [InlineKeyboardButton(
+            "𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑",
+            url=ADMIN_USERNAME,
+            api_kwargs={
+                "style": "danger",
+                "icon_custom_emoji_id": "5958376256788502078"
+            }
+        )]
     ])
     await update.message.reply_text(
-        f"💬 **𝐂𝐎𝐍𝐓𝐀𝐂𝐓 {BRAND_NAME} 𝐎𝐖𝐍𝐄𝐑 👑**\n\n"
-        f"👇 **𝐓𝐚𝐩 𝐭𝐡𝐞 𝐁𝐮𝐭𝐭𝐨𝐧 𝐁𝐞𝐥𝐨𝐰 𝐭𝐨 𝐂𝐨𝐧𝐭𝐚𝐜𝐭!**",
+        f'{ce("5443038326535759644", "💬")} <b>𝐂𝐎𝐍𝐓𝐀𝐂𝐓 {BRAND_NAME} 𝐎𝐖𝐍𝐄𝐑</b> {ce("5958376256788502078", "👑")}\n\n'
+        f'{ce("5875008416132370818", "👇")} <b>𝐓𝐚𝐩 𝐭𝐡𝐞 𝐁𝐮𝐭𝐭𝐨𝐧 𝐁𝐞𝐥𝐨𝐰 𝐭𝐨 𝐂𝐨𝐧𝐭𝐚𝐜𝐭!</b>',
         reply_markup=kb,
-        parse_mode="Markdown",
+        parse_mode="HTML",
         disable_web_page_preview=True
     )
 
@@ -262,12 +297,12 @@ async def stats_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     join_count = get_next_count(JOIN_COUNTER_FILE) - 1
 
     stats_text = (
-        f"📊 **𝐁𝐎𝐓 𝐒𝐓𝐀𝐓𝐈𝐒𝐓𝐈𝐂𝐒** 📊\n\n"
-        f"👥 Total Unique Users: `{total_users}`\n"
-        f"🚀 Total /start Count: `{start_count}`\n"
-        f"📢 Total Join Requests: `{join_count}`"
+        f'{ce("5231200819986047254", "📊")} <b>𝐁𝐎𝐓 𝐒𝐓𝐀𝐓𝐈𝐒𝐓𝐈𝐂𝐒</b> {ce("5231200819986047254", "📊")}\n\n'
+        f'{ce("5942877472163892475", "👥")} Total Unique Users: <code>{total_users}</code>\n'
+        f'{ce("5415655814079723871", "🚀")} Total /start Count: <code>{start_count}</code>\n'
+        f'{ce("5424818078833715060", "📢")} Total Join Requests: <code>{join_count}</code>'
     )
-    await update.message.reply_text(stats_text, parse_mode="Markdown")
+    await update.message.reply_text(stats_text, parse_mode="HTML")
 
 async def broadcast_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
@@ -275,7 +310,10 @@ async def broadcast_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
         return
 
     if not context.args:
-        await update.message.reply_text("⚠️ Example: `/broadcast Hello!`", parse_mode="Markdown")
+        await update.message.reply_text(
+            f'{ce("5447644880824181073", "⚠️")} Example: <code>/broadcast Hello!</code>',
+            parse_mode="HTML"
+        )
         return
 
     broadcast_text = " ".join(context.args)
@@ -285,15 +323,22 @@ async def broadcast_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     for uid in users:
         try:
-            await context.bot.send_message(chat_id=uid, text=broadcast_text, parse_mode="Markdown", disable_web_page_preview=True)
+            await context.bot.send_message(
+                chat_id=uid,
+                text=broadcast_text,
+                parse_mode="HTML",
+                disable_web_page_preview=True
+            )
             success += 1
             await asyncio.sleep(0.02)
         except Exception:
             failed += 1
 
     await update.message.reply_text(
-        f"✅ **𝐁𝐫𝐨𝐚𝐝𝐜𝐚𝐬𝐭 𝐂𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐝!**\n\n📨 Success: `{success}`\n❌ Failed: `{failed}`",
-        parse_mode="Markdown"
+        f'{ce("5206607081334906820", "✅")} <b>𝐁𝐫𝐨𝐚𝐝𝐜𝐚𝐬𝐭 𝐂𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐝!</b>\n\n'
+        f'{ce("5253742260054409879", "📨")} Success: <code>{success}</code>\n'
+        f'{ce("5210952531676504517", "❌")} Failed: <code>{failed}</code>',
+        parse_mode="HTML"
     )
 
 async def forward_channel_posts(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -328,9 +373,9 @@ class handler(BaseHTTPRequestHandler):
 
                 try:
                     await application.bot.set_my_commands([
-                        BotCommand("start", "🚀 𝐒𝐓𝐀𝐑𝐓 𝐓𝐇𝐄 𝐁𝐎𝐓"),
-                        BotCommand("channel", "📢 𝐉𝐎𝐈𝐍 𝐌.𝐊 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋"),
-                        BotCommand("contact", "💬 𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑 👑"),
+                        BotCommand("start", "𝐒𝐓𝐀𝐑𝐓 𝐓𝐇𝐄 𝐁𝐎𝐓"),
+                        BotCommand("channel", "𝐉𝐎𝐈𝐍 𝐌.𝐊 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋"),
+                        BotCommand("contact", "𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑"),
                     ])
                 except Exception as cmd_err:
                     print(f"Set commands error: {cmd_err}")
