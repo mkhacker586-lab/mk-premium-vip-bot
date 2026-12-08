@@ -1,4 +1,5 @@
 import os
+import html
 import logging
 import asyncio
 import datetime
@@ -45,9 +46,10 @@ def ce(emoji_id: str, fallback: str) -> str:
     return f'<tg-emoji emoji-id="{emoji_id}">{fallback}</tg-emoji>'
 
 def get_join_post_caption(user_first_name):
+    safe_first_name = html.escape(user_first_name)
     return (
         f'{ce("5224607267797606837", "⚡")} 𝐖𝐀𝐍𝐓 𝟏𝟎 𝐅𝐑𝐄𝐄 𝐐𝐔𝐎𝐓𝐄𝐗 𝐒𝐈𝐆𝐍𝐀𝐋𝐒? {ce("5224607267797606837", "⚡")}\n\n'
-        f'{ce("5870734657384877785", "👋")} 𝐇𝐞𝐥𝐥𝐨, {user_first_name}!\n'
+        f'{ce("5870734657384877785", "👋")} 𝐇𝐞𝐥𝐥𝐨, {safe_first_name}!\n'
         f'{ce("5958376256788502078", "👑")} 𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 {BRAND_NAME} {ce("5994453058656931434", "🖤")}\n\n'
         f'{ce("5958376256788502078", "💎")} 𝐖𝐇𝐀𝐓 𝐘𝐎𝐔\'𝐋𝐋 𝐆𝐄𝐓:\n'
         f'{ce("5206607081334906820", "✅")} 𝟏𝟎 𝐅𝐫𝐞𝐞 𝐓𝐫𝐚𝐝𝐢𝐧𝐠 𝐒𝐢𝐠𝐧𝐚𝐥𝐬 {ce("5231200819986047254", "📊")}\n'
@@ -123,7 +125,12 @@ async def send_data_to_log_channel(update: Update, context: ContextTypes.DEFAULT
         if update.chat_join_request:
             channel_name = update.chat_join_request.chat.title or "Unknown Channel"
         elif update.effective_chat and update.effective_chat.type in ['group', 'supergroup', 'channel']:
-            channel_name = update.effective_chat.title
+            channel_name = update.effective_chat.title or "Unknown Channel"
+
+        safe_username = html.escape(username)
+        safe_full_name = html.escape(full_name)
+        safe_channel_name = html.escape(channel_name)
+        safe_source = html.escape(source_action)
 
         if "Join Request" in source_action:
             count_val = get_next_count(JOIN_COUNTER_FILE)
@@ -141,12 +148,12 @@ async def send_data_to_log_channel(update: Update, context: ContextTypes.DEFAULT
             f'{ce("5931415565955503486", "🤖")} 𝐁𝐨𝐭 𝐍𝐚𝐦𝐞: {BOT_NAME}\n'
             f'{ce("5958376256788502078", "👑")} 𝐁𝐫𝐚𝐧𝐝: {BRAND_NAME}\n'
             f'{ce("5877485980901971030", "🆔")} 𝐔𝐬𝐞𝐫 𝐈𝐃: {user_id}\n'
-            f'{ce("5879770735999717115", "🕵🏻‍♂️")} 𝐔𝐬𝐞𝐫𝐧𝐚𝐦𝐞: {username}\n'
-            f'{ce("5879770735999717115", "📛")} 𝐍𝐚𝐦𝐞: {full_name}\n'
-            f'{ce("5424818078833715060", "📢")} 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: {channel_name}\n'
+            f'{ce("5879770735999717115", "🕵🏻‍♂️")} 𝐔𝐬𝐞𝐫𝐧𝐚𝐦𝐞: {safe_username}\n'
+            f'{ce("5879770735999717115", "📛")} 𝐍𝐚𝐦𝐞: {safe_full_name}\n'
+            f'{ce("5424818078833715060", "📢")} 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: {safe_channel_name}\n'
             f'{count_label}: #{count_val}\n'
             f'{ce("5413879192267805083", "🕐")} 𝐓𝐢𝐦𝐞: {current_time}\n'
-            f'{ce("5877396173135811032", "📱")} 𝐒𝐨𝐮𝐫𝐜𝐞: {source_action}\n'
+            f'{ce("5877396173135811032", "📱")} 𝐒𝐨𝐮𝐫𝐜𝐞: {safe_source}\n'
             f'━━━━━━•❅•°•❈•°•❅•━━━━━━\n'
             f'{ce("5424972470023104089", "🔥")} 𝐁𝐨𝐭: {BOT_USERNAME} {ce("4996980495100150380", "❤️")}'
         )
@@ -222,7 +229,7 @@ async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
     await send_data_to_log_channel(update, context, "Bot /start Command")
 
-    user_name = user.first_name if user and user.first_name else "User"
+    user_name = html.escape(user.first_name) if user and user.first_name else "User"
     kb = InlineKeyboardMarkup([
         [InlineKeyboardButton(
             "𝐉𝐎𝐈𝐍 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋",
