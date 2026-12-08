@@ -181,11 +181,11 @@ async def send_first_post(chat_id, user, context):
 
         keyboard_1 = [
     [InlineKeyboardButton(
-        "⭐️ 𝙹𝙾𝙸𝙽 𝙼.𝙺 𝙿𝚁𝙴𝙼𝙸𝚄𝙼 𝚅𝙸𝙿 𝙲𝙷𝙰𝙽𝙽𝙴𝙻 ⭐️",
+        "𝙹𝙾𝙸𝙽 𝙼.𝙺 𝙿𝚁𝙴𝙼𝙸𝚄𝙼 𝚅𝙸𝙿 𝙲𝙷𝙰𝙽𝙽𝙴𝙻",
         url=CHANNEL_LINK,
         api_kwargs={
             "style": "primary",
-            "icon_custom_emoji_id": "5438496463044752972"
+            "icon_custom_emoji_id": "5271604874419647061"
         })]
 ]
 
