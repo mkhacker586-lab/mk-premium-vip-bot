@@ -180,8 +180,14 @@ async def send_first_post(chat_id, user, context):
         caption_text_1 = get_join_post_caption(user_first_name)
 
         keyboard_1 = [
-            [InlineKeyboardButton("🚀 𝐉𝐎𝐈𝐍 𝐌.𝐊 𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝐕𝐈𝐏 𝐂𝐇𝐀𝐍𝐍𝐄𝐋 🚀", url=CHANNEL_LINK)]
-        ]
+    [InlineKeyboardButton(
+        "⭐️ 𝙹𝙾𝙸𝙽 𝙼.𝙺 𝙿𝚁𝙴𝙼𝙸𝚄𝙼 𝚅𝙸𝙿 𝙲𝙷𝙰𝙽𝙽𝙴𝙻 ⭐️",
+        url=CHANNEL_LINK,
+        api_kwargs={
+            "style": "primary",
+            "icon_custom_emoji_id": "5438496463044752972"
+        })]
+]
 
         await context.bot.send_photo(
             chat_id=chat_id,
